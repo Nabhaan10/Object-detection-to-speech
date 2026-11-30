@@ -34,6 +34,10 @@ An AI-powered application that detects objects in an image, identifies their spa
 6. The VITS model generates audio from the description.
 7. The application displays the processed image, description, and generated audio.
 
+## Demo
+
+[Watch the full demo with audio](https://github.com/user-attachments/assets/fd5b832c-97d7-486a-9ba3-58164651fa02)
+
 ## Installation
 
 ### 1. Clone the repository
